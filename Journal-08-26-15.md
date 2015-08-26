@@ -1,5 +1,5 @@
 What is Computer Science?
-Computer Science is the understanding behind how a computer works and operates.
+Computer Science is the understanding behind how a computer works and operates. To be a problem solver.
 
 What are the advantages of writing programs?
 The advantages of writing programs can be from making programs specific to what you need to helping you learning how to make your own games.
